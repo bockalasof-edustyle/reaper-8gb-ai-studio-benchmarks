@@ -1,0 +1,271 @@
+{
+  "schema_version": "2026.12",
+  "engine": "surge_xt_effects",
+  "total_fx_presets": 24,
+  "presets": [
+    {
+      "id": "Reverb2__Amazing_Big_Hall_Send",
+      "name": "Amazing Big Hall (Send)",
+      "fx_type": 11,
+      "fx_type_name": "Reverb 2",
+      "is_send_preset": true,
+      "mix_slot": 9,
+      "srgfx_rel_path": "Reverb 2/Amazing Big Hall (Send).srgfx",
+      "rfxchain_path": "Surge_FXChains/fx/Reverb2__Amazing_Big_Hall_Send.RfxChain",
+      "role": "Lush cathedral/hall auxiliary reverb (100% wet send)"
+    },
+    {
+      "id": "Reverb2__Ambience",
+      "name": "Ambience",
+      "fx_type": 11,
+      "fx_type_name": "Reverb 2",
+      "is_send_preset": false,
+      "mix_slot": 9,
+      "srgfx_rel_path": "Reverb 2/Ambience.srgfx",
+      "rfxchain_path": "Surge_FXChains/fx/Reverb2__Ambience.RfxChain",
+      "role": "Subtle early room ambience for dry stems"
+    },
+    {
+      "id": "Reverb2__Anybody_Canyon",
+      "name": "Anybody Canyon",
+      "fx_type": 11,
+      "fx_type_name": "Reverb 2",
+      "is_send_preset": true,
+      "mix_slot": 9,
+      "srgfx_rel_path": "Reverb 2/Anybody Canyon.srgfx",
+      "rfxchain_path": "Surge_FXChains/fx/Reverb2__Anybody_Canyon.RfxChain",
+      "role": "Deep vast canyon acoustic reflection space"
+    },
+    {
+      "id": "Reverb1__Cathedral_1",
+      "name": "Cathedral 1",
+      "fx_type": 2,
+      "fx_type_name": "Reverb 1",
+      "is_send_preset": false,
+      "mix_slot": 10,
+      "srgfx_rel_path": "Reverb 1/Cathedral 1.srgfx",
+      "rfxchain_path": "Surge_FXChains/fx/Reverb1__Cathedral_1.RfxChain",
+      "role": "Sacred stone cathedral algorithmic reverb"
+    },
+    {
+      "id": "Reverb1__Concert_Hall",
+      "name": "Concert Hall",
+      "fx_type": 2,
+      "fx_type_name": "Reverb 1",
+      "is_send_preset": false,
+      "mix_slot": 10,
+      "srgfx_rel_path": "Reverb 1/Concert Hall.srgfx",
+      "rfxchain_path": "Surge_FXChains/fx/Reverb1__Concert_Hall.RfxChain",
+      "role": "Natural classical concert hall tail"
+    },
+    {
+      "id": "Airwindows__Galactic",
+      "name": "Galactic",
+      "fx_type": 14,
+      "fx_type_name": "Airwindows",
+      "is_send_preset": true,
+      "mix_slot": null,
+      "srgfx_rel_path": "Airwindows/Ambience/Galactic.srgfx",
+      "rfxchain_path": "Surge_FXChains/fx/Airwindows__Galactic.RfxChain",
+      "role": "Airwindows Galactic endless smooth reverb"
+    },
+    {
+      "id": "Airwindows__Chamber",
+      "name": "Chamber",
+      "fx_type": 14,
+      "fx_type_name": "Airwindows",
+      "is_send_preset": false,
+      "mix_slot": null,
+      "srgfx_rel_path": "Airwindows/Ambience/Chamber.srgfx",
+      "rfxchain_path": "Surge_FXChains/fx/Airwindows__Chamber.RfxChain",
+      "role": "Airwindows warm early chamber reflections"
+    },
+    {
+      "id": "Airwindows__MatrixVerb",
+      "name": "MatrixVerb",
+      "fx_type": 14,
+      "fx_type_name": "Airwindows",
+      "is_send_preset": false,
+      "mix_slot": null,
+      "srgfx_rel_path": "Airwindows/Ambience/MatrixVerb.srgfx",
+      "rfxchain_path": "Surge_FXChains/fx/Airwindows__MatrixVerb.RfxChain",
+      "role": "Airwindows algorithmic matrix space"
+    },
+    {
+      "id": "Nimbus__Creepy_Combo_Send",
+      "name": "Creepy Combo (Send)",
+      "fx_type": 22,
+      "fx_type_name": "Nimbus",
+      "is_send_preset": true,
+      "mix_slot": 11,
+      "srgfx_rel_path": "Nimbus/Creepy Combo (Send).srgfx",
+      "rfxchain_path": "Surge_FXChains/fx/Nimbus__Creepy_Combo_Send.RfxChain",
+      "role": "Granular shimmering cloud send (Nimbus)"
+    },
+    {
+      "id": "Nimbus__Subliminal_Fluff_Send",
+      "name": "Subliminal Fluff (Send)",
+      "fx_type": 22,
+      "fx_type_name": "Nimbus",
+      "is_send_preset": true,
+      "mix_slot": 11,
+      "srgfx_rel_path": "Nimbus/Subliminal Fluff (Send).srgfx",
+      "rfxchain_path": "Surge_FXChains/fx/Nimbus__Subliminal_Fluff_Send.RfxChain",
+      "role": "Soft pitch-diffused granular aura send"
+    },
+    {
+      "id": "Delay__Analog_Echo",
+      "name": "Analog Echo",
+      "fx_type": 1,
+      "fx_type_name": "Delay",
+      "is_send_preset": false,
+      "mix_slot": 10,
+      "srgfx_rel_path": "Delay/Analog Echo.srgfx",
+      "rfxchain_path": "Surge_FXChains/fx/Delay__Analog_Echo.RfxChain",
+      "role": "Warm dark analog bucket-brigade echo"
+    },
+    {
+      "id": "Delay__Basic_1_4",
+      "name": "Basic 1/4",
+      "fx_type": 1,
+      "fx_type_name": "Delay",
+      "is_send_preset": true,
+      "mix_slot": 10,
+      "srgfx_rel_path": "Delay/Basic 1-4.srgfx",
+      "rfxchain_path": "Surge_FXChains/fx/Delay__Basic_1_4.RfxChain",
+      "role": "Tempo-synced quarter-note stereo echo"
+    },
+    {
+      "id": "Delay__Basic_1_8",
+      "name": "Basic 1/8",
+      "fx_type": 1,
+      "fx_type_name": "Delay",
+      "is_send_preset": true,
+      "mix_slot": 10,
+      "srgfx_rel_path": "Delay/Basic 1-8.srgfx",
+      "rfxchain_path": "Surge_FXChains/fx/Delay__Basic_1_8.RfxChain",
+      "role": "Tempo-synced eighth-note stereo echo"
+    },
+    {
+      "id": "Tape__Analog",
+      "name": "Analog",
+      "fx_type": 23,
+      "fx_type_name": "Tape",
+      "is_send_preset": false,
+      "mix_slot": 11,
+      "srgfx_rel_path": "Tape/Analog.srgfx",
+      "rfxchain_path": "Surge_FXChains/fx/Tape__Analog.RfxChain",
+      "role": "CHOW Tape analog hysteresis warmth & glue"
+    },
+    {
+      "id": "Tape__Muffled_Warmth_1",
+      "name": "Muffled Warmth 1",
+      "fx_type": 23,
+      "fx_type_name": "Tape",
+      "is_send_preset": false,
+      "mix_slot": 11,
+      "srgfx_rel_path": "Tape/Muffled Warmth 1.srgfx",
+      "rfxchain_path": "Surge_FXChains/fx/Tape__Muffled_Warmth_1.RfxChain",
+      "role": "Aged dark tape rolloff for brittle synths"
+    },
+    {
+      "id": "Tape__Fattening_Send",
+      "name": "Fattening (Send)",
+      "fx_type": 23,
+      "fx_type_name": "Tape",
+      "is_send_preset": true,
+      "mix_slot": 11,
+      "srgfx_rel_path": "Tape/Fattening (Send).srgfx",
+      "rfxchain_path": "Surge_FXChains/fx/Tape__Fattening_Send.RfxChain",
+      "role": "Parallel tape body saturation"
+    },
+    {
+      "id": "Bonsai__Subtle",
+      "name": "Subtle",
+      "fx_type": 28,
+      "fx_type_name": "Bonsai",
+      "is_send_preset": false,
+      "mix_slot": 10,
+      "srgfx_rel_path": "Bonsai/Subtle.srgfx",
+      "rfxchain_path": "Surge_FXChains/fx/Bonsai__Subtle.RfxChain",
+      "role": "Gentle sub-bass & odd-harmonic saturation"
+    },
+    {
+      "id": "Conditioner__Limiter_1",
+      "name": "Limiter 1",
+      "fx_type": 8,
+      "fx_type_name": "Conditioner",
+      "is_send_preset": false,
+      "mix_slot": null,
+      "srgfx_rel_path": "Conditioner/Limiter 1.srgfx",
+      "rfxchain_path": "Surge_FXChains/fx/Conditioner__Limiter_1.RfxChain",
+      "role": "Integrated tilt-EQ + transparent bus limiter"
+    },
+    {
+      "id": "Exciter__Soft_Exciter",
+      "name": "Soft Exciter",
+      "fx_type": 19,
+      "fx_type_name": "Exciter",
+      "is_send_preset": false,
+      "mix_slot": 4,
+      "srgfx_rel_path": "Exciter/Soft Exciter.srgfx",
+      "rfxchain_path": "Surge_FXChains/fx/Exciter__Soft_Exciter.RfxChain",
+      "role": "Subtle upper air harmonic shimmer"
+    },
+    {
+      "id": "MidSide__Tight_Bass",
+      "name": "Tight Bass",
+      "fx_type": 26,
+      "fx_type_name": "Mid-Side Tool",
+      "is_send_preset": false,
+      "mix_slot": null,
+      "srgfx_rel_path": "Mid-Side Tool/Tight Bass.srgfx",
+      "rfxchain_path": "Surge_FXChains/fx/MidSide__Tight_Bass.RfxChain",
+      "role": "Mono-folds stereo sub (<100 Hz) on Side channel"
+    },
+    {
+      "id": "MidSide__MS_EQ",
+      "name": "M-S EQ",
+      "fx_type": 26,
+      "fx_type_name": "Mid-Side Tool",
+      "is_send_preset": false,
+      "mix_slot": null,
+      "srgfx_rel_path": "Mid-Side Tool/M-S EQ.srgfx",
+      "rfxchain_path": "Surge_FXChains/fx/MidSide__MS_EQ.RfxChain",
+      "role": "Mid-Side tonal shaping matrix"
+    },
+    {
+      "id": "Chorus__Analog_Warmth",
+      "name": "Analog Warmth",
+      "fx_type": 9,
+      "fx_type_name": "Chorus",
+      "is_send_preset": false,
+      "mix_slot": 7,
+      "srgfx_rel_path": "Chorus/Analog Warmth.srgfx",
+      "rfxchain_path": "Surge_FXChains/fx/Chorus__Analog_Warmth.RfxChain",
+      "role": "Gentle analog ensemble chorus smoothing"
+    },
+    {
+      "id": "Ensemble__Glassy_Highs",
+      "name": "Glassy Highs",
+      "fx_type": 20,
+      "fx_type_name": "Ensemble",
+      "is_send_preset": false,
+      "mix_slot": 11,
+      "srgfx_rel_path": "Ensemble/Glassy Highs.srgfx",
+      "rfxchain_path": "Surge_FXChains/fx/Ensemble__Glassy_Highs.RfxChain",
+      "role": "BBD string ensemble chorus shimmer"
+    },
+    {
+      "id": "Resonator__Older_Record",
+      "name": "Older Record",
+      "fx_type": 17,
+      "fx_type_name": "Resonator",
+      "is_send_preset": false,
+      "mix_slot": 11,
+      "srgfx_rel_path": "Resonator/Older Record.srgfx",
+      "rfxchain_path": "Surge_FXChains/fx/Resonator__Older_Record.RfxChain",
+      "role": "Triple-band woody cabinet resonator"
+    }
+  ]
+}

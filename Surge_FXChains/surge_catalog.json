@@ -1,0 +1,1994 @@
+{
+  "schema_version": "2026.12",
+  "engine": "surge_xt",
+  "total_presets": 51,
+  "wavetable_presets": 21,
+  "presets": [
+    {
+      "id": "Bass__Sub_1",
+      "name": "Sub 1",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Bass",
+      "fxp_rel_path": "Basses/Sub 1.fxp",
+      "rfxchain_path": "Surge_FXChains/Bass__Sub_1.RfxChain",
+      "family": "bass_sub",
+      "roles": [
+        "perc_bass",
+        "drone_pad"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "role": "Clean warm analog sub-bass foundation",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [],
+      "has_builtin_reverb_or_delay": false,
+      "has_embedded_wt": true,
+      "a_octave": -1
+    },
+    {
+      "id": "Bass__Sub_2",
+      "name": "Sub 2",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Bass",
+      "fxp_rel_path": "Basses/Sub 2.fxp",
+      "rfxchain_path": "Surge_FXChains/Bass__Sub_2.RfxChain",
+      "family": "bass_sub",
+      "roles": [
+        "perc_bass",
+        "drone_pad"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E2",
+        "E5",
+        "E6"
+      ],
+      "role": "Deep pure sub-sine foundation bass",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [],
+      "has_builtin_reverb_or_delay": false,
+      "has_embedded_wt": true,
+      "a_octave": -1
+    },
+    {
+      "id": "Bass__Sub_3",
+      "name": "Sub 3",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Bass",
+      "fxp_rel_path": "Basses/Sub 3.fxp",
+      "rfxchain_path": "Surge_FXChains/Bass__Sub_3.RfxChain",
+      "family": "bass_sub",
+      "roles": [
+        "perc_bass",
+        "drone_pad"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E2",
+        "E5",
+        "E6"
+      ],
+      "role": "Weighted fundamental sub-bass with low harmonic glow",
+      "scenemode": 0,
+      "polymode": 2,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 5,
+          "name": "Distortion"
+        }
+      ],
+      "has_builtin_reverb_or_delay": false,
+      "has_embedded_wt": false,
+      "a_octave": -1
+    },
+    {
+      "id": "Bass__Sub_4",
+      "name": "Sub 4",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Bass",
+      "fxp_rel_path": "Basses/Sub 4.fxp",
+      "rfxchain_path": "Surge_FXChains/Bass__Sub_4.RfxChain",
+      "family": "bass_sub",
+      "roles": [
+        "perc_bass",
+        "drone_pad"
+      ],
+      "epoch_fit": [
+        "E2",
+        "E3",
+        "E5",
+        "E6"
+      ],
+      "role": "Dense analog sub-bass sustain",
+      "scenemode": 0,
+      "polymode": 2,
+      "fx_bypass": 0,
+      "active_fx_types": [],
+      "has_builtin_reverb_or_delay": false,
+      "has_embedded_wt": false,
+      "a_octave": -1
+    },
+    {
+      "id": "Bass__Sub_Square",
+      "name": "Sub Square 1",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Bass",
+      "fxp_rel_path": "Basses/Sub Square.fxp",
+      "rfxchain_path": "Surge_FXChains/Bass__Sub_Square.RfxChain",
+      "family": "bass_sub",
+      "roles": [
+        "perc_bass"
+      ],
+      "epoch_fit": [
+        "E5",
+        "E6"
+      ],
+      "role": "Hollow square sub-bass for gritty low-end weight",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [],
+      "has_builtin_reverb_or_delay": false,
+      "has_embedded_wt": false,
+      "a_octave": 0
+    },
+    {
+      "id": "Bass__Deep_End",
+      "name": "Deep end",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Bass",
+      "fxp_rel_path": "Basses/Deep End.fxp",
+      "rfxchain_path": "Surge_FXChains/Bass__Deep_End.RfxChain",
+      "family": "bass_sub",
+      "roles": [
+        "perc_bass",
+        "drone_pad"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E5",
+        "E6"
+      ],
+      "role": "Heavy sub rumble bass for cinematic drops",
+      "scenemode": 0,
+      "polymode": 4,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 5,
+          "name": "Distortion"
+        }
+      ],
+      "has_builtin_reverb_or_delay": false,
+      "has_embedded_wt": false,
+      "a_octave": -1
+    },
+    {
+      "id": "Bass__Rumble",
+      "name": "Rumble",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Bass",
+      "fxp_rel_path": "Basses/Rumble.fxp",
+      "rfxchain_path": "Surge_FXChains/Bass__Rumble.RfxChain",
+      "family": "bass_sub",
+      "roles": [
+        "perc_bass",
+        "drone_pad"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E5",
+        "E6"
+      ],
+      "role": "Dark rumbling sub-drone bass",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 8,
+          "name": "Conditioner"
+        }
+      ],
+      "has_builtin_reverb_or_delay": false,
+      "has_embedded_wt": false,
+      "a_octave": 0
+    },
+    {
+      "id": "Bass__Mellow",
+      "name": "Mellow",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Bass",
+      "fxp_rel_path": "Basses/Mellow.fxp",
+      "rfxchain_path": "Surge_FXChains/Bass__Mellow.RfxChain",
+      "family": "bass_sub",
+      "roles": [
+        "perc_bass",
+        "plucked"
+      ],
+      "epoch_fit": [
+        "E3",
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "role": "Rounded muted acoustic-like synth bass",
+      "scenemode": 0,
+      "polymode": 4,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 8,
+          "name": "Conditioner"
+        },
+        {
+          "slot": 5,
+          "code": 1,
+          "name": "Delay"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": false,
+      "a_octave": -1
+    },
+    {
+      "id": "Bass__Smoothie",
+      "name": "Smootie",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Bass",
+      "fxp_rel_path": "Basses/Smoothie.fxp",
+      "rfxchain_path": "Surge_FXChains/Bass__Smoothie.RfxChain",
+      "family": "bass_sub",
+      "roles": [
+        "perc_bass"
+      ],
+      "epoch_fit": [
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "role": "Smooth low-passed finger/analog bass",
+      "scenemode": 0,
+      "polymode": 2,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 6,
+          "name": "EQ"
+        }
+      ],
+      "has_builtin_reverb_or_delay": false,
+      "has_embedded_wt": false,
+      "a_octave": -1
+    },
+    {
+      "id": "Bass__FM_Sub",
+      "name": "FM Sub",
+      "source": "3rdParty:Jacky Ligon",
+      "author": "Jacky Ligon",
+      "fxp_category": "Jacky Ligon\\Basses",
+      "fxp_rel_path": "Jacky Ligon/Basses/FM Sub.fxp",
+      "rfxchain_path": "Surge_FXChains/Bass__FM_Sub.RfxChain",
+      "family": "bass_sub",
+      "roles": [
+        "perc_bass"
+      ],
+      "epoch_fit": [
+        "E5",
+        "E6"
+      ],
+      "role": "Focused FM sub-bass with crisp transient definition",
+      "scenemode": 0,
+      "polymode": 3,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 12,
+          "name": "Flanger"
+        },
+        {
+          "slot": 5,
+          "code": 5,
+          "name": "Distortion"
+        },
+        {
+          "slot": 6,
+          "code": 1,
+          "name": "Delay"
+        },
+        {
+          "slot": 7,
+          "code": 6,
+          "name": "EQ"
+        },
+        {
+          "slot": 8,
+          "code": 8,
+          "name": "Conditioner"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": false,
+      "a_octave": 0
+    },
+    {
+      "id": "Bass__String_Bass",
+      "name": "String Bass",
+      "source": "3rdParty:LinnStrument MPE",
+      "author": "Roger Linn",
+      "fxp_category": "LinnStrument MPE\\Basses",
+      "fxp_rel_path": "LinnStrument MPE/Basses/String Bass.fxp",
+      "rfxchain_path": "Surge_FXChains/Bass__String_Bass.RfxChain",
+      "family": "bass_sub",
+      "roles": [
+        "perc_bass",
+        "plucked"
+      ],
+      "epoch_fit": [
+        "E2",
+        "E3",
+        "E4",
+        "E6"
+      ],
+      "role": "Plucked acoustic contrabass physical-style synth patch",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [],
+      "has_builtin_reverb_or_delay": false,
+      "has_embedded_wt": true,
+      "a_octave": 0
+    },
+    {
+      "id": "Pad__Burden",
+      "name": "Burden",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Pad",
+      "fxp_rel_path": "Pads/Burden.fxp",
+      "rfxchain_path": "Surge_FXChains/Pad__Burden.RfxChain",
+      "family": "hybrids_ambient",
+      "roles": [
+        "drone_pad"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E2",
+        "E3",
+        "E5",
+        "E6"
+      ],
+      "role": "Somber heavy dark atmospheric pad",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 2,
+          "name": "Reverb 1"
+        },
+        {
+          "slot": 5,
+          "code": 1,
+          "name": "Delay"
+        },
+        {
+          "slot": 7,
+          "code": 8,
+          "name": "Conditioner"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": false,
+      "a_octave": -1
+    },
+    {
+      "id": "Pad__Ghost_Pad",
+      "name": "Ghost pad",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Pad",
+      "fxp_rel_path": "Pads/Ghost Pad.fxp",
+      "rfxchain_path": "Surge_FXChains/Pad__Ghost_Pad.RfxChain",
+      "family": "hybrids_ambient",
+      "roles": [
+        "drone_pad"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E5",
+        "E6"
+      ],
+      "role": "Spectral haunting ambient drone pad",
+      "scenemode": 2,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 1,
+          "name": "Delay"
+        },
+        {
+          "slot": 2,
+          "code": 6,
+          "name": "EQ"
+        },
+        {
+          "slot": 3,
+          "code": 2,
+          "name": "Reverb 1"
+        },
+        {
+          "slot": 5,
+          "code": 1,
+          "name": "Delay"
+        },
+        {
+          "slot": 7,
+          "code": 8,
+          "name": "Conditioner"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": false,
+      "a_octave": 1
+    },
+    {
+      "id": "Pad__Distant",
+      "name": "Distant",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Pad",
+      "fxp_rel_path": "Pads/Distant.fxp",
+      "rfxchain_path": "Surge_FXChains/Pad__Distant.RfxChain",
+      "family": "hybrids_ambient",
+      "roles": [
+        "drone_pad"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E2",
+        "E5",
+        "E6"
+      ],
+      "role": "Far recessed misty background pad",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 1,
+          "name": "Delay"
+        },
+        {
+          "slot": 2,
+          "code": 2,
+          "name": "Reverb 1"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": false,
+      "a_octave": 0
+    },
+    {
+      "id": "Pad__Moody_Statement",
+      "name": "Moody statement",
+      "source": "Factory",
+      "author": "Macc",
+      "fxp_category": "Pad",
+      "fxp_rel_path": "Pads/Moody Statement.fxp",
+      "rfxchain_path": "Surge_FXChains/Pad__Moody_Statement.RfxChain",
+      "family": "hybrids_ambient",
+      "roles": [
+        "drone_pad"
+      ],
+      "epoch_fit": [
+        "E3",
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "role": "Melancholic warm minor-friendly synth pad",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 9,
+          "name": "Chorus"
+        },
+        {
+          "slot": 3,
+          "code": 4,
+          "name": "Rotary"
+        },
+        {
+          "slot": 5,
+          "code": 1,
+          "name": "Delay"
+        },
+        {
+          "slot": 7,
+          "code": 2,
+          "name": "Reverb 1"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": true,
+      "a_octave": 0
+    },
+    {
+      "id": "Pad__Subtle_Comb_Strings",
+      "name": "Subtle Comb Strings",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Pad",
+      "fxp_rel_path": "Pads/Subtle Comb Strings.fxp",
+      "rfxchain_path": "Surge_FXChains/Pad__Subtle_Comb_Strings.RfxChain",
+      "family": "bowed_strings",
+      "roles": [
+        "drone_pad",
+        "melodic_solo"
+      ],
+      "epoch_fit": [
+        "E3",
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "role": "Comb-resonated airy string pad without harshness",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 1,
+          "name": "Delay"
+        },
+        {
+          "slot": 2,
+          "code": 6,
+          "name": "EQ"
+        },
+        {
+          "slot": 5,
+          "code": 2,
+          "name": "Reverb 1"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": false,
+      "a_octave": -1
+    },
+    {
+      "id": "Pad__MKS70_Warm_Pad",
+      "name": "Buggy Brass",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Polysynth",
+      "fxp_rel_path": "Pads/MKS-70 Warm Pad.fxp",
+      "rfxchain_path": "Surge_FXChains/Pad__MKS70_Warm_Pad.RfxChain",
+      "family": "hybrids_ambient",
+      "roles": [
+        "drone_pad"
+      ],
+      "epoch_fit": [
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "role": "Classic warm lush analog poly pad",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 1,
+          "name": "Delay"
+        },
+        {
+          "slot": 5,
+          "code": 2,
+          "name": "Reverb 1"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": false,
+      "a_octave": 0
+    },
+    {
+      "id": "Pad__Choir_Pad_Thing",
+      "name": "Choirpad thing",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Pad",
+      "fxp_rel_path": "Pads/Choir Pad Thing.fxp",
+      "rfxchain_path": "Surge_FXChains/Pad__Choir_Pad_Thing.RfxChain",
+      "family": "choir_vocal",
+      "roles": [
+        "drone_pad"
+      ],
+      "epoch_fit": [
+        "E2",
+        "E3",
+        "E6"
+      ],
+      "role": "Formant choir synth pad for liturgical or solemn layers",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 5,
+          "code": 1,
+          "name": "Delay"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": true,
+      "a_octave": 0
+    },
+    {
+      "id": "Pad__Verb_Pad",
+      "name": "Verb Pad",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Pad",
+      "fxp_rel_path": "Pads/Verb Pad.fxp",
+      "rfxchain_path": "Surge_FXChains/Pad__Verb_Pad.RfxChain",
+      "family": "hybrids_ambient",
+      "roles": [
+        "drone_pad"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E5",
+        "E6"
+      ],
+      "role": "Long diffused reverb-soaked ambient bed",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 2,
+          "name": "Reverb 1"
+        },
+        {
+          "slot": 2,
+          "code": 9,
+          "name": "Chorus"
+        },
+        {
+          "slot": 7,
+          "code": 6,
+          "name": "EQ"
+        },
+        {
+          "slot": 8,
+          "code": 8,
+          "name": "Conditioner"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": false,
+      "a_octave": 0
+    },
+    {
+      "id": "Pad__Winter_Warmer",
+      "name": "Winter warmer",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Pad (choir)",
+      "fxp_rel_path": "Pads/Winter Warmer.fxp",
+      "rfxchain_path": "Surge_FXChains/Pad__Winter_Warmer.RfxChain",
+      "family": "hybrids_ambient",
+      "roles": [
+        "drone_pad"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E3",
+        "E4",
+        "E6"
+      ],
+      "role": "Slow cold-to-warm breathing pad",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 3,
+          "name": "Phaser"
+        },
+        {
+          "slot": 5,
+          "code": 1,
+          "name": "Delay"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": true,
+      "a_octave": 1
+    },
+    {
+      "id": "Pad__Yeti_Funeral",
+      "name": "Yeti funeral",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Pad",
+      "fxp_rel_path": "Pads/Yeti Funeral.fxp",
+      "rfxchain_path": "Surge_FXChains/Pad__Yeti_Funeral.RfxChain",
+      "family": "hybrids_ambient",
+      "roles": [
+        "drone_pad"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E2",
+        "E5"
+      ],
+      "role": "Deep funeral low resonant drone pad",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 6,
+          "name": "EQ"
+        },
+        {
+          "slot": 5,
+          "code": 1,
+          "name": "Delay"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": true,
+      "a_octave": 0
+    },
+    {
+      "id": "Pad__Bowed",
+      "name": "Bowed",
+      "source": "3rdParty:Altenberg",
+      "author": "Altenberg",
+      "fxp_category": "Altenberg Patches\\Pads",
+      "fxp_rel_path": "Altenberg/Pads/Bowed.fxp",
+      "rfxchain_path": "Surge_FXChains/Pad__Bowed.RfxChain",
+      "family": "bowed_strings",
+      "roles": [
+        "drone_pad",
+        "melodic_solo"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E2",
+        "E3",
+        "E6"
+      ],
+      "role": "Physical bowed resonator pad texture",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 14,
+          "name": "Airwindows"
+        },
+        {
+          "slot": 5,
+          "code": 11,
+          "name": "Reverb 2"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": false,
+      "a_octave": 0
+    },
+    {
+      "id": "Pad__Iso_Pad",
+      "name": "Iso Pad",
+      "source": "3rdParty:Jacky Ligon",
+      "author": "Jacky Ligon",
+      "fxp_category": "Jacky Ligon\\Ambiance",
+      "fxp_rel_path": "Jacky Ligon/Ambiance/Iso Pad.fxp",
+      "rfxchain_path": "Surge_FXChains/Pad__Iso_Pad.RfxChain",
+      "family": "hybrids_ambient",
+      "roles": [
+        "drone_pad"
+      ],
+      "epoch_fit": [
+        "E2",
+        "E3",
+        "E6"
+      ],
+      "role": "Balanced drone bed for ison/pedal tones",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 12,
+          "name": "Flanger"
+        },
+        {
+          "slot": 2,
+          "code": 1,
+          "name": "Delay"
+        },
+        {
+          "slot": 5,
+          "code": 2,
+          "name": "Reverb 1"
+        },
+        {
+          "slot": 6,
+          "code": 11,
+          "name": "Reverb 2"
+        },
+        {
+          "slot": 7,
+          "code": 6,
+          "name": "EQ"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": true,
+      "a_octave": 0
+    },
+    {
+      "id": "Pad__Alias_Glass_Voice_1",
+      "name": "Alias Glass Voice 1",
+      "source": "3rdParty:Luna",
+      "author": "Luna",
+      "fxp_category": "Luna\\Pads",
+      "fxp_rel_path": "Luna/Atmospheres/Alias Glass Voice 1.fxp",
+      "rfxchain_path": "Surge_FXChains/Pad__Alias_Glass_Voice_1.RfxChain",
+      "family": "harmonics_textures",
+      "roles": [
+        "drone_pad",
+        "phrase_accent"
+      ],
+      "epoch_fit": [
+        "E2",
+        "E5",
+        "E6"
+      ],
+      "role": "Crystalline glassy vocal-like shimmer atmosphere",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 1,
+          "name": "Delay"
+        },
+        {
+          "slot": 2,
+          "code": 14,
+          "name": "Airwindows"
+        },
+        {
+          "slot": 5,
+          "code": 1,
+          "name": "Delay"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": false,
+      "a_octave": 0
+    },
+    {
+      "id": "Pluck__Bell_1",
+      "name": "Bell 1",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Pluck (fast)",
+      "fxp_rel_path": "Plucks/Bell 1.fxp",
+      "rfxchain_path": "Surge_FXChains/Pluck__Bell_1.RfxChain",
+      "family": "mallets_bells",
+      "roles": [
+        "plucked",
+        "phrase_accent"
+      ],
+      "epoch_fit": [
+        "E2",
+        "E3",
+        "E4",
+        "E6"
+      ],
+      "role": "Clear resonant bell strike with decay",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 5,
+          "code": 2,
+          "name": "Reverb 1"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": true,
+      "a_octave": 0
+    },
+    {
+      "id": "Pluck__Bell_2",
+      "name": "Bell 2",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Pluck (fast)",
+      "fxp_rel_path": "Plucks/Bell 2.fxp",
+      "rfxchain_path": "Surge_FXChains/Pluck__Bell_2.RfxChain",
+      "family": "mallets_bells",
+      "roles": [
+        "plucked",
+        "phrase_accent"
+      ],
+      "epoch_fit": [
+        "E2",
+        "E3",
+        "E4",
+        "E6"
+      ],
+      "role": "Warm FM glass bell tone",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 6,
+          "name": "EQ"
+        },
+        {
+          "slot": 2,
+          "code": 8,
+          "name": "Conditioner"
+        },
+        {
+          "slot": 5,
+          "code": 2,
+          "name": "Reverb 1"
+        },
+        {
+          "slot": 6,
+          "code": 1,
+          "name": "Delay"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": true,
+      "a_octave": 0
+    },
+    {
+      "id": "Pluck__Fantasy_Bell",
+      "name": "Fantasy Bell",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Pluck",
+      "fxp_rel_path": "Plucks/Fantasy Bell.fxp",
+      "rfxchain_path": "Surge_FXChains/Pluck__Fantasy_Bell.RfxChain",
+      "family": "mallets_bells",
+      "roles": [
+        "plucked",
+        "phrase_accent"
+      ],
+      "epoch_fit": [
+        "E2",
+        "E4",
+        "E6"
+      ],
+      "role": "Bell-chime accent with long airy shimmer",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 2,
+          "name": "Reverb 1"
+        },
+        {
+          "slot": 5,
+          "code": 1,
+          "name": "Delay"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": true,
+      "a_octave": 0
+    },
+    {
+      "id": "Pluck__Harmonics_1",
+      "name": "Harmonics 1",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Pluck",
+      "fxp_rel_path": "Plucks/Harmonics 1.fxp",
+      "rfxchain_path": "Surge_FXChains/Pluck__Harmonics_1.RfxChain",
+      "family": "harmonics_textures",
+      "roles": [
+        "plucked",
+        "phrase_accent"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E2",
+        "E3",
+        "E5",
+        "E6"
+      ],
+      "role": "Clean plucked overtone harmonic strike",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 6,
+          "name": "EQ"
+        },
+        {
+          "slot": 5,
+          "code": 1,
+          "name": "Delay"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": true,
+      "a_octave": 0
+    },
+    {
+      "id": "Pluck__Simple_Waveguide",
+      "name": "Simple Waveguide",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Pluck (fast)",
+      "fxp_rel_path": "Plucks/Simple Waveguide.fxp",
+      "rfxchain_path": "Surge_FXChains/Pluck__Simple_Waveguide.RfxChain",
+      "family": "plucked_strings",
+      "roles": [
+        "plucked",
+        "melodic_solo"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E2",
+        "E3",
+        "E6"
+      ],
+      "role": "Karplus-Strong waveguide plucked string modeling",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [],
+      "has_builtin_reverb_or_delay": false,
+      "has_embedded_wt": false,
+      "a_octave": 0
+    },
+    {
+      "id": "Pluck__Comb_Pluck",
+      "name": "Combpluck",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Pluck",
+      "fxp_rel_path": "Plucks/Comb Pluck.fxp",
+      "rfxchain_path": "Surge_FXChains/Pluck__Comb_Pluck.RfxChain",
+      "family": "plucked_strings",
+      "roles": [
+        "plucked",
+        "melodic_solo"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E3",
+        "E5",
+        "E6"
+      ],
+      "role": "Comb-filter acoustic string pluck",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 5,
+          "code": 1,
+          "name": "Delay"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": false,
+      "a_octave": -1
+    },
+    {
+      "id": "Pluck__East",
+      "name": "East",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Pluck",
+      "fxp_rel_path": "Plucks/East.fxp",
+      "rfxchain_path": "Surge_FXChains/Pluck__East.RfxChain",
+      "family": "plucked_strings",
+      "roles": [
+        "plucked",
+        "melodic_solo"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E2",
+        "E3",
+        "E6"
+      ],
+      "role": "Eastern hammered/plucked modal string",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 2,
+          "code": 1,
+          "name": "Delay"
+        },
+        {
+          "slot": 5,
+          "code": 2,
+          "name": "Reverb 1"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": true,
+      "a_octave": 0
+    },
+    {
+      "id": "Pluck__Fog",
+      "name": "Fog",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Pluck",
+      "fxp_rel_path": "Plucks/Fog.fxp",
+      "rfxchain_path": "Surge_FXChains/Pluck__Fog.RfxChain",
+      "family": "harmonics_textures",
+      "roles": [
+        "plucked",
+        "phrase_accent"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E5",
+        "E6"
+      ],
+      "role": "Distant muted foggy chime pluck",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 5,
+          "code": 1,
+          "name": "Delay"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": true,
+      "a_octave": 0
+    },
+    {
+      "id": "Pluck__Dark_Bell",
+      "name": "ik_dark_bell",
+      "source": "3rdParty:Inigo Kennedy",
+      "author": "Inigo Kennedy",
+      "fxp_category": "inigo_kennedy_02",
+      "fxp_rel_path": "Inigo Kennedy/Atmospheres/Dark Bell.fxp",
+      "rfxchain_path": "Surge_FXChains/Pluck__Dark_Bell.RfxChain",
+      "family": "mallets_bells",
+      "roles": [
+        "plucked",
+        "phrase_accent",
+        "drone_pad"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E2",
+        "E5",
+        "E6"
+      ],
+      "role": "Deep ominous ritual bronze bell texture",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 5,
+          "code": 1,
+          "name": "Delay"
+        },
+        {
+          "slot": 6,
+          "code": 2,
+          "name": "Reverb 1"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": true,
+      "a_octave": 0
+    },
+    {
+      "id": "Keys__Church",
+      "name": "Church",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Keyboard",
+      "fxp_rel_path": "Keys/Church.fxp",
+      "rfxchain_path": "Surge_FXChains/Keys__Church.RfxChain",
+      "family": "keys_organ",
+      "roles": [
+        "drone_pad",
+        "melodic_solo"
+      ],
+      "epoch_fit": [
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "role": "Pipe/church organ sustained cathedral chords",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 5,
+          "code": 2,
+          "name": "Reverb 1"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": true,
+      "a_octave": 0
+    },
+    {
+      "id": "Keys__Organ_1",
+      "name": "Organ 1",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Keyboard",
+      "fxp_rel_path": "Keys/Organ 1.fxp",
+      "rfxchain_path": "Surge_FXChains/Keys__Organ_1.RfxChain",
+      "family": "keys_organ",
+      "roles": [
+        "drone_pad",
+        "melodic_solo"
+      ],
+      "epoch_fit": [
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "role": "Clean drawbar organ sustain",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 6,
+          "name": "EQ"
+        },
+        {
+          "slot": 2,
+          "code": 4,
+          "name": "Rotary"
+        },
+        {
+          "slot": 5,
+          "code": 1,
+          "name": "Delay"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": true,
+      "a_octave": 0
+    },
+    {
+      "id": "Keys__Organ_2",
+      "name": "Organ 2",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Keyboard",
+      "fxp_rel_path": "Keys/Organ 2.fxp",
+      "rfxchain_path": "Surge_FXChains/Keys__Organ_2.RfxChain",
+      "family": "keys_organ",
+      "roles": [
+        "drone_pad",
+        "melodic_solo"
+      ],
+      "epoch_fit": [
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "role": "Warm reedy pipe organ tone",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 3,
+          "name": "Phaser"
+        },
+        {
+          "slot": 2,
+          "code": 6,
+          "name": "EQ"
+        },
+        {
+          "slot": 5,
+          "code": 1,
+          "name": "Delay"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": false,
+      "a_octave": 0
+    },
+    {
+      "id": "Keys__Digi_Harpsi",
+      "name": "Sawteeth",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Pad",
+      "fxp_rel_path": "Keys/Digi Harpsi.fxp",
+      "rfxchain_path": "Surge_FXChains/Keys__Digi_Harpsi.RfxChain",
+      "family": "keys_organ",
+      "roles": [
+        "plucked",
+        "melodic_solo"
+      ],
+      "epoch_fit": [
+        "E3",
+        "E4"
+      ],
+      "role": "Plucked Baroque/digital harpsichord",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 5,
+          "code": 1,
+          "name": "Delay"
+        },
+        {
+          "slot": 6,
+          "code": 2,
+          "name": "Reverb 1"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": false,
+      "a_octave": 0
+    },
+    {
+      "id": "Keys__Soft_Suitcase",
+      "name": "Softsuit",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Keyboard",
+      "fxp_rel_path": "Keys/Soft Suitcase.fxp",
+      "rfxchain_path": "Surge_FXChains/Keys__Soft_Suitcase.RfxChain",
+      "family": "keys_organ",
+      "roles": [
+        "plucked",
+        "drone_pad"
+      ],
+      "epoch_fit": [
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "role": "Warm mellow electric piano chords",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 6,
+          "name": "EQ"
+        },
+        {
+          "slot": 5,
+          "code": 2,
+          "name": "Reverb 1"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": false,
+      "a_octave": 0
+    },
+    {
+      "id": "Keys__Glass_Harpsichord",
+      "name": "Glass Harpsichord",
+      "source": "3rdParty:Dan Maurer",
+      "author": "Dan Maurer",
+      "fxp_category": "Keyboard",
+      "fxp_rel_path": "Dan Maurer/Keys/Glass Harpsichord.fxp",
+      "rfxchain_path": "Surge_FXChains/Keys__Glass_Harpsichord.RfxChain",
+      "family": "keys_organ",
+      "roles": [
+        "plucked",
+        "melodic_solo"
+      ],
+      "epoch_fit": [
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "role": "Crystalline plucked glass-harpsichord",
+      "scenemode": 2,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 2,
+          "code": 2,
+          "name": "Reverb 1"
+        },
+        {
+          "slot": 4,
+          "code": 2,
+          "name": "Reverb 1"
+        },
+        {
+          "slot": 5,
+          "code": 1,
+          "name": "Delay"
+        },
+        {
+          "slot": 6,
+          "code": 2,
+          "name": "Reverb 1"
+        },
+        {
+          "slot": 7,
+          "code": 9,
+          "name": "Chorus"
+        },
+        {
+          "slot": 8,
+          "code": 6,
+          "name": "EQ"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": true,
+      "a_octave": -1
+    },
+    {
+      "id": "Keys__Organish",
+      "name": "Organish",
+      "source": "3rdParty:Altenberg",
+      "author": "Altenberg",
+      "fxp_category": "Keys",
+      "fxp_rel_path": "Altenberg/Organs/Organish.fxp",
+      "rfxchain_path": "Surge_FXChains/Keys__Organish.RfxChain",
+      "family": "keys_organ",
+      "roles": [
+        "drone_pad"
+      ],
+      "epoch_fit": [
+        "E2",
+        "E3",
+        "E6"
+      ],
+      "role": "Breath-like subtle chamber organ",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 21,
+          "name": "Combulator"
+        },
+        {
+          "slot": 2,
+          "code": 14,
+          "name": "Airwindows"
+        },
+        {
+          "slot": 5,
+          "code": 14,
+          "name": "Airwindows"
+        },
+        {
+          "slot": 6,
+          "code": 22,
+          "name": "Nimbus"
+        },
+        {
+          "slot": 7,
+          "code": 16,
+          "name": "Graphic EQ"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": false,
+      "a_octave": 0
+    },
+    {
+      "id": "Wind__Tragic_Winds",
+      "name": "Tragic winds",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Wind",
+      "fxp_rel_path": "Winds/Tragic Winds.fxp",
+      "rfxchain_path": "Surge_FXChains/Wind__Tragic_Winds.RfxChain",
+      "family": "winds",
+      "roles": [
+        "melodic_solo",
+        "drone_pad"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E2",
+        "E3",
+        "E5",
+        "E6"
+      ],
+      "role": "Somber breathy woodwind/brass lament lead",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 6,
+          "name": "EQ"
+        },
+        {
+          "slot": 5,
+          "code": 2,
+          "name": "Reverb 1"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": false,
+      "a_octave": -1
+    },
+    {
+      "id": "Wind__Dreamy_Flute",
+      "name": "Dreamy flutee",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Wind",
+      "fxp_rel_path": "Winds/Dreamy Flute.fxp",
+      "rfxchain_path": "Surge_FXChains/Wind__Dreamy_Flute.RfxChain",
+      "family": "winds",
+      "roles": [
+        "melodic_solo"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E2",
+        "E4",
+        "E6"
+      ],
+      "role": "Soft airy ambient flute melody voice",
+      "scenemode": 0,
+      "polymode": 4,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 1,
+          "name": "Delay"
+        },
+        {
+          "slot": 5,
+          "code": 2,
+          "name": "Reverb 1"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": true,
+      "a_octave": -1
+    },
+    {
+      "id": "Wind__Flute_1",
+      "name": "Flute 1",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Winds",
+      "fxp_rel_path": "Winds/Flute 1.fxp",
+      "rfxchain_path": "Surge_FXChains/Wind__Flute_1.RfxChain",
+      "family": "winds",
+      "roles": [
+        "melodic_solo"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "role": "Focused expressive synth flute lead",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 8,
+          "name": "Conditioner"
+        },
+        {
+          "slot": 5,
+          "code": 2,
+          "name": "Reverb 1"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": false,
+      "a_octave": 0
+    },
+    {
+      "id": "Brass__JX10_Double_Brass",
+      "name": "Sawteeth",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "Pad",
+      "fxp_rel_path": "Brass/JX-10 Double Brass.fxp",
+      "rfxchain_path": "Surge_FXChains/Brass__JX10_Double_Brass.RfxChain",
+      "family": "brass",
+      "roles": [
+        "drone_pad",
+        "melodic_solo"
+      ],
+      "epoch_fit": [
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "role": "Warm cinematic analog brass swell",
+      "scenemode": 2,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 5,
+          "code": 1,
+          "name": "Delay"
+        },
+        {
+          "slot": 6,
+          "code": 2,
+          "name": "Reverb 1"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": false,
+      "a_octave": 1
+    },
+    {
+      "id": "Strings__Chamber_Strings",
+      "name": "Chamber Strings",
+      "source": "3rdParty:Malfunction",
+      "author": "Malfunction",
+      "fxp_category": "Malfunction\\Strings",
+      "fxp_rel_path": "Malfunction/Strings/Chamber Strings.fxp",
+      "rfxchain_path": "Surge_FXChains/Strings__Chamber_Strings.RfxChain",
+      "family": "bowed_strings",
+      "roles": [
+        "drone_pad",
+        "melodic_solo"
+      ],
+      "epoch_fit": [
+        "E3",
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "role": "Small ensemble bowed string pad",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 7,
+          "code": 2,
+          "name": "Reverb 1"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": true,
+      "a_octave": 0
+    },
+    {
+      "id": "Wind__Arabian_Flute",
+      "name": "Arabian Flute",
+      "source": "3rdParty:Argitoth",
+      "author": "Argitoth",
+      "fxp_category": "Argitoth\\Winds",
+      "fxp_rel_path": "Argitoth/Winds/Arabian Flute.fxp",
+      "rfxchain_path": "Surge_FXChains/Wind__Arabian_Flute.RfxChain",
+      "family": "winds",
+      "roles": [
+        "melodic_solo"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E2",
+        "E6"
+      ],
+      "role": "Expressive modal reed/flute solo texture",
+      "scenemode": 0,
+      "polymode": 3,
+      "fx_bypass": 0,
+      "active_fx_types": [],
+      "has_builtin_reverb_or_delay": false,
+      "has_embedded_wt": true,
+      "a_octave": 0
+    },
+    {
+      "id": "Brass__Brass_Swells",
+      "name": "Brass Swells",
+      "source": "3rdParty:Jacky Ligon",
+      "author": "Jacky Ligon",
+      "fxp_category": "Jacky Ligon\\Ambiance",
+      "fxp_rel_path": "Jacky Ligon/Ambiance/Brass Swells.fxp",
+      "rfxchain_path": "Surge_FXChains/Brass__Brass_Swells.RfxChain",
+      "family": "brass",
+      "roles": [
+        "drone_pad"
+      ],
+      "epoch_fit": [
+        "E3",
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "role": "Slow blooming cinematic brass swell bed",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 3,
+          "name": "Phaser"
+        },
+        {
+          "slot": 2,
+          "code": 1,
+          "name": "Delay"
+        },
+        {
+          "slot": 5,
+          "code": 12,
+          "name": "Flanger"
+        },
+        {
+          "slot": 6,
+          "code": 11,
+          "name": "Reverb 2"
+        },
+        {
+          "slot": 7,
+          "code": 11,
+          "name": "Reverb 2"
+        },
+        {
+          "slot": 8,
+          "code": 14,
+          "name": "Airwindows"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": false,
+      "a_octave": -1
+    },
+    {
+      "id": "FX__Unsettler",
+      "name": "Unsettler",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "FX",
+      "fxp_rel_path": "FX/Unsettler.fxp",
+      "rfxchain_path": "Surge_FXChains/FX__Unsettler.RfxChain",
+      "family": "harmonics_textures",
+      "roles": [
+        "phrase_accent",
+        "drone_pad"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E5",
+        "E6"
+      ],
+      "role": "Eerie dark tension texture & dissonance cue",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 5,
+          "code": 2,
+          "name": "Reverb 1"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": false,
+      "a_octave": 0
+    },
+    {
+      "id": "FX__Rather_Low",
+      "name": "Rather low",
+      "source": "Factory",
+      "author": "Claes",
+      "fxp_category": "FX",
+      "fxp_rel_path": "FX/Rather Low.fxp",
+      "rfxchain_path": "Surge_FXChains/FX__Rather_Low.RfxChain",
+      "family": "hybrids_ambient",
+      "roles": [
+        "drone_pad",
+        "phrase_accent"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E5",
+        "E6"
+      ],
+      "role": "Subterranean low evolving dark noise drone",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 5,
+          "code": 1,
+          "name": "Delay"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": false,
+      "a_octave": -2
+    },
+    {
+      "id": "FX__Ritual",
+      "name": "Ritual",
+      "source": "3rdParty:Altenberg",
+      "author": "Altenberg",
+      "fxp_category": "Altenberg Patches\\FX",
+      "fxp_rel_path": "Altenberg/FX/Ritual.fxp",
+      "rfxchain_path": "Surge_FXChains/FX__Ritual.RfxChain",
+      "family": "harmonics_textures",
+      "roles": [
+        "phrase_accent",
+        "drone_pad"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E2",
+        "E6"
+      ],
+      "role": "Ceremonial dark atmospheric resonance FX",
+      "scenemode": 2,
+      "polymode": 4,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 20,
+          "name": "Ensemble"
+        },
+        {
+          "slot": 2,
+          "code": 16,
+          "name": "Graphic EQ"
+        },
+        {
+          "slot": 5,
+          "code": 14,
+          "name": "Airwindows"
+        },
+        {
+          "slot": 7,
+          "code": 14,
+          "name": "Airwindows"
+        },
+        {
+          "slot": 8,
+          "code": 14,
+          "name": "Airwindows"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": false,
+      "a_octave": -1
+    },
+    {
+      "id": "FX__Bell_Cave",
+      "name": "ik_bell_cave",
+      "source": "3rdParty:Inigo Kennedy",
+      "author": "Inigo Kennedy",
+      "fxp_category": "inigo_kennedy_01",
+      "fxp_rel_path": "Inigo Kennedy/Atmospheres/Bell Cave.fxp",
+      "rfxchain_path": "Surge_FXChains/FX__Bell_Cave.RfxChain",
+      "family": "mallets_bells",
+      "roles": [
+        "phrase_accent",
+        "drone_pad"
+      ],
+      "epoch_fit": [
+        "E1",
+        "E2",
+        "E5",
+        "E6"
+      ],
+      "role": "Cavernous echoing metallic bell atmosphere",
+      "scenemode": 0,
+      "polymode": 0,
+      "fx_bypass": 0,
+      "active_fx_types": [
+        {
+          "slot": 1,
+          "code": 1,
+          "name": "Delay"
+        },
+        {
+          "slot": 2,
+          "code": 2,
+          "name": "Reverb 1"
+        },
+        {
+          "slot": 7,
+          "code": 8,
+          "name": "Conditioner"
+        }
+      ],
+      "has_builtin_reverb_or_delay": true,
+      "has_embedded_wt": false,
+      "a_octave": 0
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+Surge XT & Surge XT Effects — 75 Free REAPER .RfxChain Presets (GPLv3)
+
+Includes:
+- 51 Surge XT synth .RfxChain presets (monophonic 40–90 Hz sub-bass beds, FM subs, modal pads, keys, brass swells, percussion)
+- 24 Surge XT Effects .RfxChain chains (Mid/Side bass tightening, Airwindows reverb chambers, limiters, soft exciters, delay/chorus sends)
+- JSON indexes for scripted batch session assembly in REAPER
+
+Plugin requirement: Free open-source Surge XT / Surge XT Effects VST3 (Surge Synth Team, GPLv3). Zero proprietary plugins required.
+
+Install path (Windows): %APPDATA%\REAPER\FXChains\Surge_FXChains\
+Install path (macOS): ~/Library/Application Support/REAPER/FXChains/Surge_FXChains/
+
+Measured studio notes, Audio-to-MIDI stem cleanup test (MuScriptor vs Basic Pitch in REAPER), and full tool workflow:
+- Surge XT in REAPER: https://tools.catharsisgroove.com/surge-xt/
+- MuScriptor vs Basic Pitch REAPER Test: https://blog.catharsisgroove.com/muscriptor-vs-basic-pitch-audio-to-midi-reaper/
+- Catharsis Groove Digital Workshop: https://tools.catharsisgroove.com/
